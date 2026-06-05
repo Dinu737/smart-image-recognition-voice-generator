@@ -55,3 +55,15 @@ Dinesh Ghule
 ### Architecture
 ![Architecture](https://github.com/Dinu737/smart-image-recognition-voice-generator/blob/165760fe896d8e39f2ed446077ac6dd78e7af866/architecture.jpg.png)
 
+### DynamoDb
+![DynamoDB](https://github.com/Dinu737/smart-image-recognition-voice-generator/blob/e868b2eb48949b186b9dc9698d18cbfdb768bb80/dynamoDB.jpg.png)
+
+### Lambda Function Code
+![lambda_function]()
+
+### CloudWatch Detection 
+![CloudWatch]()
+
+### Final Output in mp3 file 
+![mp3]()
+
