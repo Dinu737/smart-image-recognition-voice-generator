@@ -62,7 +62,7 @@ Dinesh Ghule
 ![lambda_function](https://github.com/Dinu737/smart-image-recognition-voice-generator/blob/24736e185784a6aeb4d1400681570a42f3ed1003/lambdacode.jpg.png)
 
 ### CloudWatch Detection 
-![CloudWatch]()
+![CloudWatch](https://github.com/Dinu737/smart-image-recognition-voice-generator/blob/3c8288f1a91e086c6207f8306325800bf19fa01d/cloudwatch.jpg.png)
 
 ### Final Output in mp3 file 
 ![mp3]()
