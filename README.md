@@ -52,3 +52,6 @@ Generated Audio:
 ## Author
 
 Dinesh Ghule
+### Architecture
+![Architecture](https://github.com/Dinu737/smart-image-recognition-voice-generator/blob/165760fe896d8e39f2ed446077ac6dd78e7af866/architecture.jpg.png)
+
