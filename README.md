@@ -59,7 +59,7 @@ Dinesh Ghule
 ![DynamoDB](https://github.com/Dinu737/smart-image-recognition-voice-generator/blob/e868b2eb48949b186b9dc9698d18cbfdb768bb80/dynamoDB.jpg.png)
 
 ### Lambda Function Code
-![lambda_function]()
+![lambda_function](https://github.com/Dinu737/smart-image-recognition-voice-generator/blob/24736e185784a6aeb4d1400681570a42f3ed1003/lambdacode.jpg.png)
 
 ### CloudWatch Detection 
 ![CloudWatch]()
